@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery | GoExplore</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <nav>
+        <a href="index.html" class="logo">Go<span>Explore</span></a>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="gallery.html" class="active">Gallery</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="mobile-toggle"><i class="fas fa-bars"></i></div>
+    </nav>
+
+    <header class="hero small-hero">
+        <h1>Our Travel Gallery</h1>
+        <p>Captured moments from around the world.</p>
+    </header>
+
+    <section class="gallery">
+        <div class="gallery-grid">
+            <div class="gallery-item"><img src="assets/images/hero.png" alt="Travel 1"></div>
+            <div class="gallery-item"><img src="assets/images/bali.png" alt="Travel 2"></div>
+            <div class="gallery-item"><img src="assets/images/paris.png" alt="Travel 3"></div>
+            <div class="gallery-item"><img src="assets/images/alps.png" alt="Travel 4"></div>
+            <div class="gallery-item"><img src="assets/images/bali.png" alt="Travel 5"></div>
+            <div class="gallery-item"><img src="assets/images/hero.png" alt="Travel 6"></div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-col">
+                <a href="#" class="logo" style="color: white;">Go<span>Explore</span></a>
+                <p style="margin-top: 1rem; color: #ccc;">Your trusted partner for worldwide travel and adventure.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Contact Us</h4>
+                <ul>
+                    <li><i class="fas fa-map-marker-alt"></i> 123 Travel Road, NY</li>
+                    <li><i class="fas fa-phone"></i> +1 234 567 890</li>
+                    <li><i class="fas fa-envelope"></i> info@goexplore.com</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2026 GoExplore Travel Agency. All rights reserved.
+        </div>
+    </footer>
+
+    <script src="assets/js/script.js"></script>
+    <style>
+        .small-hero {
+            height: 60vh;
+            background: linear-gradient(rgba(0, 51, 102, 0.6), rgba(0, 51, 102, 0.6)), url('assets/images/alps.png');
+            background-size: cover;
+            background-position: center;
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .gallery-item {
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            height: 300px;
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: var(--transition);
+        }
+
+        .gallery-item:hover img {
+            transform: scale(1.05);
+        }
+    </style>
+</body>
+
+</html>
